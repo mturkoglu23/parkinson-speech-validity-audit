@@ -1,0 +1,94 @@
+{
+  "features": [
+    "noise_floor_log_rms",
+    "low_energy_dc_offset",
+    "low_energy_7_8khz_ratio",
+    "isolated_zero_runs_per_second",
+    "leading_zero_ms",
+    "trailing_zero_ms"
+  ],
+  "repeated_nested_cv": {
+    "accuracy": {
+      "mean": 0.9948717948717949,
+      "sd": 0.013414060609758909,
+      "min": 0.9487179487179487,
+      "max": 1.0
+    },
+    "balanced_accuracy": {
+      "mean": 0.9948412698412697,
+      "sd": 0.013135996417391048,
+      "min": 0.9523809523809523,
+      "max": 1.0
+    },
+    "sensitivity": {
+      "mean": 0.9944444444444442,
+      "sd": 0.017099639201419242,
+      "min": 0.9444444444444444,
+      "max": 1.0
+    },
+    "specificity": {
+      "mean": 0.9952380952380953,
+      "sd": 0.021295885499998002,
+      "min": 0.9047619047619048,
+      "max": 1.0
+    },
+    "macro_f1": {
+      "mean": 0.9948428484000699,
+      "sd": 0.013464216768673086,
+      "min": 0.9486842105263158,
+      "max": 1.0
+    },
+    "roc_auc": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "leading_trailing_prevalence": {
+    "PD": {
+      "n": 18,
+      "leading_zero_n": 1,
+      "trailing_zero_n": 0
+    },
+    "HC": {
+      "n": 21,
+      "leading_zero_n": 21,
+      "trailing_zero_n": 1
+    }
+  },
+  "distributions": {
+    "noise_floor_log_rms": {
+      "PD_mean": -9.133955233661018,
+      "HC_mean": -8.364296492107615,
+      "smd_PD_minus_HC": -0.7098290072878921
+    },
+    "low_energy_dc_offset": {
+      "PD_mean": -8.468712700737847e-07,
+      "HC_mean": -3.996058872767857e-07,
+      "smd_PD_minus_HC": -0.13689848093259885
+    },
+    "low_energy_7_8khz_ratio": {
+      "PD_mean": 0.009397409996285232,
+      "HC_mean": 0.005894777796685348,
+      "smd_PD_minus_HC": 0.5757637537730559
+    },
+    "isolated_zero_runs_per_second": {
+      "PD_mean": 287.6866888087319,
+      "HC_mean": 211.46148061407953,
+      "smd_PD_minus_HC": 0.5113482348811402
+    },
+    "leading_zero_ms": {
+      "PD_mean": 0.003472222222222222,
+      "HC_mean": 5.107142857142857,
+      "smd_PD_minus_HC": -3.9350619085772593
+    },
+    "trailing_zero_ms": {
+      "PD_mean": 0.0,
+      "HC_mean": 0.002976190476190476,
+      "smd_PD_minus_HC": -0.2968084198523318
+    }
+  },
+  "labels_used_for_feature_extraction": false,
+  "noise_region": "lowest-energy 10% of 25-ms frames; maximum 500 frames for FFT"
+}

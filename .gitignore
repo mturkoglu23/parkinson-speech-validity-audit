@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.npy
+*.npz
+*.safetensors
+data/
+model_cache/
+
+# Participant-level derived outputs are retained locally only.
+**/participant_features.csv
+**/oof_predictions.csv
+**/pooled_oof_predictions.csv
+**/predictions_*.csv
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+

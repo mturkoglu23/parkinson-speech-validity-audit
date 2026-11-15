@@ -1,0 +1,327 @@
+{
+  "layer1_mean": [
+    {
+      "fold": 0,
+      "threshold": 0.5250000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 1,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 2,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 3,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "layer11_mean": [
+    {
+      "fold": 0,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 0.96875,
+      "macro_f1": 0.967741935483871
+    },
+    {
+      "fold": 1,
+      "threshold": 0.4,
+      "balanced_accuracy": 0.9705882352941176,
+      "macro_f1": 0.9676071055381401
+    },
+    {
+      "fold": 2,
+      "threshold": 0.375,
+      "balanced_accuracy": 0.9705882352941176,
+      "macro_f1": 0.9676071055381401
+    },
+    {
+      "fold": 3,
+      "threshold": 0.5750000000000002,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5250000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "three_layer_means": [
+    {
+      "fold": 0,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 1,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 2,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 3,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "full_cross_layer": [
+    {
+      "fold": 0,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 1,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 2,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 3,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "egemaps_only": [
+    {
+      "fold": 0,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 1,
+      "threshold": 0.5750000000000002,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 2,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 3,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 0.9705882352941176,
+      "macro_f1": 0.9676071055381401
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 0.9705882352941176,
+      "macro_f1": 0.9687194525904204
+    }
+  ],
+  "gfcc_egemaps": [
+    {
+      "fold": 0,
+      "threshold": 0.35,
+      "balanced_accuracy": 0.90625,
+      "macro_f1": 0.9028213166144201
+    },
+    {
+      "fold": 1,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 0.9642857142857143,
+      "macro_f1": 0.9671957671957672
+    },
+    {
+      "fold": 2,
+      "threshold": 0.4,
+      "balanced_accuracy": 0.8991596638655461,
+      "macro_f1": 0.9015873015873015
+    },
+    {
+      "fold": 3,
+      "threshold": 0.4750000000000001,
+      "balanced_accuracy": 0.9705882352941176,
+      "macro_f1": 0.9676071055381401
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 0.9,
+      "macro_f1": 0.9039039039039038
+    }
+  ],
+  "layer1_plus_egemaps": [
+    {
+      "fold": 0,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 1,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 2,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 3,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "three_layer_means_plus_egemaps": [
+    {
+      "fold": 0,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 1,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 2,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 3,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "cross_layer_plus_egemaps": [
+    {
+      "fold": 0,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 1,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 2,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 3,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "claf_late_fusion": [
+    {
+      "fold": 0,
+      "weight": 0.7000000000000001,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 1,
+      "weight": 0.5,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 2,
+      "weight": 0.5,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 3,
+      "weight": 0.6000000000000001,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 4,
+      "weight": 0.5,
+      "threshold": 0.5000000000000001,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ]
+}

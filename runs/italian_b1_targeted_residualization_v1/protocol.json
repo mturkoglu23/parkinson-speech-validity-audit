@@ -1,0 +1,30 @@
+{
+  "analysis_type": "post-hoc targeted residualization sensitivity analysis",
+  "nuisance_order": [
+    "log_duration",
+    "log_rms",
+    "log_peak_abs",
+    "zero_fraction"
+  ],
+  "variants": {
+    "zero_fraction_only": [
+      3
+    ],
+    "peak_and_zero": [
+      2,
+      3
+    ],
+    "duration_and_energy": [
+      0,
+      1
+    ],
+    "all_four": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "fold_local": true,
+  "test_used_for_selection": false
+}

@@ -1,0 +1,18 @@
+{
+  "three_layer_means_plus_egemaps": {
+    "balanced_accuracy": {
+      "observed": 0.8348214285714286,
+      "null_mean": 0.49774553571428565,
+      "null_sd": 0.10085537564293857,
+      "null_95th_percentile": 0.6622023809523809,
+      "permutation_p_one_sided": 0.000999000999000999
+    },
+    "roc_auc": {
+      "observed": 0.9434523809523809,
+      "null_mean": 0.49671279761904763,
+      "null_sd": 0.12724250479735166,
+      "null_95th_percentile": 0.7053571428571428,
+      "permutation_p_one_sided": 0.000999000999000999
+    }
+  }
+}

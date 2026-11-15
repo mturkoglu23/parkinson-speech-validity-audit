@@ -1,0 +1,48 @@
+{
+  "dataset": "italian",
+  "variant": "three_layer_means_plus_egemaps",
+  "participants": 39,
+  "split_seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020
+  ],
+  "pooled_oof_rows": 780,
+  "point_estimates": {
+    "balanced_accuracy": 0.9988095238095238,
+    "roc_auc": 1.0
+  },
+  "participant_cluster_bootstrap_95_ci": {
+    "balanced_accuracy": {
+      "lower_2_5": 0.9960526315789473,
+      "median": 0.9988636363636363,
+      "upper_97_5": 1.0
+    },
+    "roc_auc": {
+      "lower_2_5": 0.9999999999999999,
+      "median": 1.0,
+      "upper_97_5": 1.0
+    },
+    "successful_replicates": 10000
+  },
+  "bootstrap_replicates_requested": 10000,
+  "bootstrap_seed": 20261115,
+  "note": "All repeated-CV OOF predictions for a resampled participant are carried together."
+}

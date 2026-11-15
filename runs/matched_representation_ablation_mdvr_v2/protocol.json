@@ -1,0 +1,21 @@
+{
+  "dataset": "mdvr",
+  "participants": 37,
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "seed": 42,
+  "variants": [
+    "layer1_mean",
+    "layer11_mean",
+    "three_layer_means",
+    "full_cross_layer",
+    "egemaps_only",
+    "gfcc_egemaps",
+    "layer1_plus_egemaps",
+    "three_layer_means_plus_egemaps",
+    "cross_layer_plus_egemaps",
+    "claf_late_fusion"
+  ],
+  "selection": "inner-OOF threshold; late fusion additionally selects weight",
+  "test_used_for_selection": false
+}

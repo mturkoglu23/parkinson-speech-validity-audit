@@ -1,0 +1,122 @@
+{
+  "layer1_mean": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 21,
+    "fp": 0,
+    "fn": 0,
+    "tp": 18
+  },
+  "layer11_mean": {
+    "accuracy": 0.9487179487179487,
+    "balanced_accuracy": 0.9484126984126984,
+    "sensitivity": 0.9444444444444444,
+    "specificity": 0.9523809523809523,
+    "macro_f1": 0.9484126984126984,
+    "roc_auc": 0.9947089947089947,
+    "tn": 20,
+    "fp": 1,
+    "fn": 1,
+    "tp": 17
+  },
+  "three_layer_means": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 21,
+    "fp": 0,
+    "fn": 0,
+    "tp": 18
+  },
+  "full_cross_layer": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 21,
+    "fp": 0,
+    "fn": 0,
+    "tp": 18
+  },
+  "egemaps_only": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 21,
+    "fp": 0,
+    "fn": 0,
+    "tp": 18
+  },
+  "gfcc_egemaps": {
+    "accuracy": 0.8974358974358975,
+    "balanced_accuracy": 0.8888888888888888,
+    "sensitivity": 0.7777777777777778,
+    "specificity": 1.0,
+    "macro_f1": 0.8940217391304348,
+    "roc_auc": 0.9894179894179895,
+    "tn": 21,
+    "fp": 0,
+    "fn": 4,
+    "tp": 14
+  },
+  "layer1_plus_egemaps": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 21,
+    "fp": 0,
+    "fn": 0,
+    "tp": 18
+  },
+  "three_layer_means_plus_egemaps": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 21,
+    "fp": 0,
+    "fn": 0,
+    "tp": 18
+  },
+  "cross_layer_plus_egemaps": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 21,
+    "fp": 0,
+    "fn": 0,
+    "tp": 18
+  },
+  "claf_late_fusion": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 21,
+    "fp": 0,
+    "fn": 0,
+    "tp": 18
+  }
+}

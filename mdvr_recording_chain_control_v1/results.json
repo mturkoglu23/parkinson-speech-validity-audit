@@ -1,0 +1,107 @@
+{
+  "features": [
+    "noise_floor_log_rms",
+    "low_energy_dc_offset",
+    "low_energy_7_8khz_ratio",
+    "isolated_zero_runs_per_second",
+    "leading_zero_ms",
+    "trailing_zero_ms"
+  ],
+  "repeated_nested_cv": {
+    "accuracy": {
+      "mean": 0.5310810810810811,
+      "sd": 0.05964989547662062,
+      "min": 0.43243243243243246,
+      "max": 0.6756756756756757
+    },
+    "balanced_accuracy": {
+      "mean": 0.5292410714285716,
+      "sd": 0.06459137244527233,
+      "min": 0.4107142857142857,
+      "max": 0.6770833333333333
+    },
+    "sensitivity": {
+      "mean": 0.515625,
+      "sd": 0.14463400952240216,
+      "min": 0.25,
+      "max": 0.8125
+    },
+    "specificity": {
+      "mean": 0.5428571428571428,
+      "sd": 0.09448322392769701,
+      "min": 0.38095238095238093,
+      "max": 0.7142857142857143
+    },
+    "macro_f1": {
+      "mean": 0.5227481128616837,
+      "sd": 0.06302482721787733,
+      "min": 0.4045977011494253,
+      "max": 0.6735294117647059
+    },
+    "roc_auc": {
+      "mean": 0.5433779761904762,
+      "sd": 0.06021929802151436,
+      "min": 0.40476190476190477,
+      "max": 0.6369047619047619
+    }
+  },
+  "leading_trailing_prevalence": {
+    "PD": {
+      "n": 16,
+      "leading_zero_n": 14,
+      "trailing_zero_n": 0
+    },
+    "HC": {
+      "n": 21,
+      "leading_zero_n": 20,
+      "trailing_zero_n": 0
+    }
+  },
+  "distributions": {
+    "noise_floor_log_rms": {
+      "PD_mean": -7.812403352588641,
+      "PD_sd": 0.22626381771681456,
+      "HC_mean": -7.84648219759551,
+      "HC_sd": 0.1712725379436388,
+      "smd_PD_minus_HC": 0.17322512743622379
+    },
+    "low_energy_dc_offset": {
+      "PD_mean": -5.930175781250001e-06,
+      "PD_sd": 1.520852725301907e-05,
+      "HC_mean": -7.990511939639137e-06,
+      "HC_sd": 1.0017911476538217e-05,
+      "smd_PD_minus_HC": 0.16470781112149416
+    },
+    "low_energy_7_8khz_ratio": {
+      "PD_mean": 0.0047187190929316135,
+      "PD_sd": 0.0020878343915792246,
+      "HC_mean": 0.004218576303146971,
+      "HC_sd": 0.001094423950131804,
+      "smd_PD_minus_HC": 0.3130419053484909
+    },
+    "isolated_zero_runs_per_second": {
+      "PD_mean": 309.8847193771611,
+      "PD_sd": 93.03870542584323,
+      "HC_mean": 328.96013282332285,
+      "HC_sd": 64.95594982431763,
+      "smd_PD_minus_HC": -0.2438200069131286
+    },
+    "leading_zero_ms": {
+      "PD_mean": 0.5867346938775511,
+      "PD_sd": 0.25759677110249796,
+      "HC_mean": 0.6252024619371559,
+      "HC_sd": 0.18734213412696712,
+      "smd_PD_minus_HC": -0.174684305069609
+    },
+    "trailing_zero_ms": {
+      "PD_mean": 0.0,
+      "PD_sd": 0.0,
+      "HC_mean": 0.0,
+      "HC_sd": 0.0,
+      "smd_PD_minus_HC": null
+    }
+  },
+  "labels_used_for_feature_extraction": false,
+  "noise_region": "lowest-energy 10% of 25-ms frames; maximum 500 frames for FFT",
+  "comparability": "identical six-variable extractor and nested evaluation as Italian B1"
+}

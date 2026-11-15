@@ -1,0 +1,11 @@
+{
+  "dataset": "italian",
+  "permutations": 1000,
+  "permutation_seed": 20261114,
+  "outer_split_seed": 42,
+  "variants": [
+    "three_layer_means_plus_egemaps"
+  ],
+  "pipeline_scope": "feature selection, scaling, SVM fitting, threshold selection and fusion-weight selection are repeated after label permutation",
+  "p_value": "one-sided add-one estimate"
+}

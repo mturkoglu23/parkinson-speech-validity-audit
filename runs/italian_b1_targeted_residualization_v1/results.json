@@ -1,0 +1,50 @@
+{
+  "zero_fraction_only": {
+    "accuracy": 0.9743589743589743,
+    "balanced_accuracy": 0.9722222222222222,
+    "sensitivity": 0.9444444444444444,
+    "specificity": 1.0,
+    "macro_f1": 0.9740863787375416,
+    "roc_auc": 0.9947089947089947,
+    "tn": 21,
+    "fp": 0,
+    "fn": 1,
+    "tp": 17
+  },
+  "peak_and_zero": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "tn": 21,
+    "fp": 0,
+    "fn": 0,
+    "tp": 18
+  },
+  "duration_and_energy": {
+    "accuracy": 0.9230769230769231,
+    "balanced_accuracy": 0.9206349206349206,
+    "sensitivity": 0.8888888888888888,
+    "specificity": 0.9523809523809523,
+    "macro_f1": 0.9222591362126246,
+    "roc_auc": 0.9576719576719577,
+    "tn": 20,
+    "fp": 1,
+    "fn": 2,
+    "tp": 16
+  },
+  "all_four": {
+    "accuracy": 0.9487179487179487,
+    "balanced_accuracy": 0.9484126984126984,
+    "sensitivity": 0.9444444444444444,
+    "specificity": 0.9523809523809523,
+    "macro_f1": 0.9484126984126984,
+    "roc_auc": 0.9841269841269841,
+    "tn": 20,
+    "fp": 1,
+    "fn": 1,
+    "tp": 17
+  }
+}
