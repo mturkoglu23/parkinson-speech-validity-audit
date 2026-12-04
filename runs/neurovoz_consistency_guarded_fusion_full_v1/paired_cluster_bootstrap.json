@@ -1,0 +1,38 @@
+{
+  "valid": true,
+  "participants": 94,
+  "repeats": 20,
+  "prediction_rows": 3760,
+  "bootstrap_seed": 20261203,
+  "bootstrap_replicates": 10000,
+  "resampling_unit": "participant; all 20 repeat predictions retained together",
+  "observed_pooled": {
+    "participant_mean_baseline": {
+      "balanced_accuracy": 0.9018795289855073,
+      "roc_auc": 0.9277253170289855
+    },
+    "fixed_consistency_guarded_fusion": {
+      "balanced_accuracy": 0.8959918478260869,
+      "roc_auc": 0.9285541213768116
+    }
+  },
+  "paired_delta_guarded_minus_baseline": {
+    "balanced_accuracy": {
+      "observed": -0.005887681159420399,
+      "ci95": [
+        -0.012205993099337786,
+        -0.0005208333333333037
+      ],
+      "probability_delta_gt_zero": 0.0121
+    },
+    "roc_auc": {
+      "observed": 0.000828804347826062,
+      "ci95": [
+        -0.002196268670511686,
+        0.00406479740002057
+      ],
+      "probability_delta_gt_zero": 0.6988
+    }
+  },
+  "test_used_for_selection": false
+}

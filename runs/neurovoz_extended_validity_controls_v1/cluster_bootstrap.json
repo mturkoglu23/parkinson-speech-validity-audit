@@ -1,0 +1,168 @@
+{
+  "estimates": {
+    "fusion": {
+      "balanced_accuracy": {
+        "mean": 0.9019583541587183,
+        "ci95": [
+          0.8454234601449275,
+          0.9503762752330414
+        ],
+        "successful_replicates": 10000
+      },
+      "roc_auc": {
+        "mean": 0.9277356703073721,
+        "ci95": [
+          0.8603464366883117,
+          0.9795940262162713
+        ],
+        "successful_replicates": 10000
+      }
+    },
+    "fusion_technical_residualized": {
+      "balanced_accuracy": {
+        "mean": 0.6768660601887817,
+        "ci95": [
+          0.6005490499898395,
+          0.7489542107685228
+        ],
+        "successful_replicates": 10000
+      },
+      "roc_auc": {
+        "mean": 0.7210170004464797,
+        "ci95": [
+          0.6259133538510101,
+          0.8095701693618881
+        ],
+        "successful_replicates": 10000
+      }
+    },
+    "fusion_combined_residualized": {
+      "balanced_accuracy": {
+        "mean": 0.6720217983712659,
+        "ci95": [
+          0.5955381864417911,
+          0.7442261096014493
+        ],
+        "successful_replicates": 10000
+      },
+      "roc_auc": {
+        "mean": 0.7193772174719104,
+        "ci95": [
+          0.6252835131352388,
+          0.8058754272314985
+        ],
+        "successful_replicates": 10000
+      }
+    },
+    "combined_nuisance_only": {
+      "balanced_accuracy": {
+        "mean": 0.704859488241878,
+        "ci95": [
+          0.6280378576750757,
+          0.7782661223531641
+        ],
+        "successful_replicates": 10000
+      },
+      "roc_auc": {
+        "mean": 0.7820165837171489,
+        "ci95": [
+          0.691387025122549,
+          0.864290061657093
+        ],
+        "successful_replicates": 10000
+      }
+    },
+    "combined_nuisance_plus_speech": {
+      "balanced_accuracy": {
+        "mean": 0.8795498829068401,
+        "ci95": [
+          0.8171907076784202,
+          0.9332276566687282
+        ],
+        "successful_replicates": 10000
+      },
+      "roc_auc": {
+        "mean": 0.9135172659361013,
+        "ci95": [
+          0.8441500998828598,
+          0.9692813599221627
+        ],
+        "successful_replicates": 10000
+      }
+    }
+  },
+  "delta_vs_fusion": {
+    "fusion_technical_residualized": {
+      "balanced_accuracy": {
+        "mean": -0.22509229396993652,
+        "ci95": [
+          -0.30932053099017387,
+          -0.1424092129584392
+        ],
+        "successful_replicates": 10000
+      },
+      "roc_auc": {
+        "mean": -0.2067186698608924,
+        "ci95": [
+          -0.3032588628074943,
+          -0.11177756696428569
+        ],
+        "successful_replicates": 10000
+      }
+    },
+    "fusion_combined_residualized": {
+      "balanced_accuracy": {
+        "mean": -0.22993655578745237,
+        "ci95": [
+          -0.3104317101840737,
+          -0.15047388216403165
+        ],
+        "successful_replicates": 10000
+      },
+      "roc_auc": {
+        "mean": -0.2083584528354616,
+        "ci95": [
+          -0.3011651935394498,
+          -0.11693909629544416
+        ],
+        "successful_replicates": 10000
+      }
+    },
+    "combined_nuisance_only": {
+      "balanced_accuracy": {
+        "mean": -0.19709886591684017,
+        "ci95": [
+          -0.2703507700120217,
+          -0.12656420454545453
+        ],
+        "successful_replicates": 10000
+      },
+      "roc_auc": {
+        "mean": -0.14571908659022315,
+        "ci95": [
+          -0.23345340630185896,
+          -0.06324447443181813
+        ],
+        "successful_replicates": 10000
+      }
+    },
+    "combined_nuisance_plus_speech": {
+      "balanced_accuracy": {
+        "mean": -0.022408471251878236,
+        "ci95": [
+          -0.04609999220505946,
+          -0.003342261904762004
+        ],
+        "successful_replicates": 10000
+      },
+      "roc_auc": {
+        "mean": -0.01421840437127073,
+        "ci95": [
+          -0.03806168147351738,
+          0.00539746700310554
+        ],
+        "successful_replicates": 10000
+      }
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "dataset": "NeuroVoz primary complete-task cohort",
+  "evaluation": "20 x 5 outer x 4 inner speaker-level nested CV",
+  "variants": [
+    "fusion",
+    "fusion_technical_residualized",
+    "fusion_combined_residualized",
+    "combined_nuisance_only",
+    "combined_nuisance_plus_speech"
+  ],
+  "summary": {
+    "fusion": {
+      "accuracy": {
+        "mean": 0.9010638297872342,
+        "sd": 0.01468417769084031
+      },
+      "balanced_accuracy": {
+        "mean": 0.9018795289855073,
+        "sd": 0.014545749399520087
+      },
+      "sensitivity": {
+        "mean": 0.8635416666666667,
+        "sd": 0.025716167520255132
+      },
+      "specificity": {
+        "mean": 0.9402173913043477,
+        "sd": 0.01709559816645762
+      },
+      "macro_f1": {
+        "mean": 0.9009982594780563,
+        "sd": 0.014722305438977597
+      },
+      "roc_auc": {
+        "mean": 0.9273437500000001,
+        "sd": 0.00880513198888134
+      }
+    },
+    "fusion_technical_residualized": {
+      "accuracy": {
+        "mean": 0.6771276595744681,
+        "sd": 0.03315525486499256
+      },
+      "balanced_accuracy": {
+        "mean": 0.6768115942028985,
+        "sd": 0.03253358955886815
+      },
+      "sensitivity": {
+        "mean": 0.6916666666666667,
+        "sd": 0.07665093278673146
+      },
+      "specificity": {
+        "mean": 0.6619565217391306,
+        "sd": 0.04650505485805292
+      },
+      "macro_f1": {
+        "mean": 0.675940668402614,
+        "sd": 0.03305145600429163
+      },
+      "roc_auc": {
+        "mean": 0.723516757246377,
+        "sd": 0.030363628536657708
+      }
+    },
+    "fusion_combined_residualized": {
+      "accuracy": {
+        "mean": 0.6723404255319148,
+        "sd": 0.04414708100636847
+      },
+      "balanced_accuracy": {
+        "mean": 0.6720561594202897,
+        "sd": 0.0444533008421702
+      },
+      "sensitivity": {
+        "mean": 0.6854166666666666,
+        "sd": 0.06154237117866355
+      },
+      "specificity": {
+        "mean": 0.658695652173913,
+        "sd": 0.08044869692253366
+      },
+      "macro_f1": {
+        "mean": 0.6710326178467202,
+        "sd": 0.04499993158335085
+      },
+      "roc_auc": {
+        "mean": 0.7210597826086956,
+        "sd": 0.026781003683806398
+      }
+    },
+    "combined_nuisance_only": {
+      "accuracy": {
+        "mean": 0.7031914893617022,
+        "sd": 0.032175124197746416
+      },
+      "balanced_accuracy": {
+        "mean": 0.704891304347826,
+        "sd": 0.03216751191296966
+      },
+      "sensitivity": {
+        "mean": 0.6250000000000001,
+        "sd": 0.04966996338993914
+      },
+      "specificity": {
+        "mean": 0.7847826086956522,
+        "sd": 0.04982308767695062
+      },
+      "macro_f1": {
+        "mean": 0.7014959695429541,
+        "sd": 0.032580547683094006
+      },
+      "roc_auc": {
+        "mean": 0.7846127717391304,
+        "sd": 0.030047395547910853
+      }
+    },
+    "combined_nuisance_plus_speech": {
+      "accuracy": {
+        "mean": 0.8781914893617022,
+        "sd": 0.013577683240017702
+      },
+      "balanced_accuracy": {
+        "mean": 0.8794157608695654,
+        "sd": 0.01367003190635946
+      },
+      "sensitivity": {
+        "mean": 0.821875,
+        "sd": 0.017199540572539522
+      },
+      "specificity": {
+        "mean": 0.9369565217391305,
+        "sd": 0.02328593145059992
+      },
+      "macro_f1": {
+        "mean": 0.877983130559374,
+        "sd": 0.013574512659751795
+      },
+      "roc_auc": {
+        "mean": 0.912986865942029,
+        "sd": 0.008112307105834672
+      }
+    }
+  },
+  "test_used_for_selection": false,
+  "linear_residualization_limitation": "Linear residualization cannot remove all nonlinear nuisance relationships available to an RBF-SVM.",
+  "random_size_control": {
+    "n58_balanced": {
+      "accuracy": {
+        "mean_across_subsets": 0.8734137931034484,
+        "sd_across_subsets": 0.027376135400001226,
+        "percentile95_across_subset_means": [
+          0.8314224137931034,
+          0.9373491379310344
+        ]
+      },
+      "balanced_accuracy": {
+        "mean_across_subsets": 0.8734137931034484,
+        "sd_across_subsets": 0.0273761354000012,
+        "percentile95_across_subset_means": [
+          0.8314224137931034,
+          0.9373491379310344
+        ]
+      },
+      "sensitivity": {
+        "mean_across_subsets": 0.8436206896551722,
+        "sd_across_subsets": 0.034350997385502874,
+        "percentile95_across_subset_means": [
+          0.7865948275862068,
+          0.922155172413793
+        ]
+      },
+      "specificity": {
+        "mean_across_subsets": 0.9032068965517241,
+        "sd_across_subsets": 0.02585153433107483,
+        "percentile95_across_subset_means": [
+          0.8572844827586207,
+          0.9522844827586205
+        ]
+      },
+      "macro_f1": {
+        "mean_across_subsets": 0.8731844250452793,
+        "sd_across_subsets": 0.027465896956674982,
+        "percentile95_across_subset_means": [
+          0.8310028516871509,
+          0.9372929172906592
+        ]
+      },
+      "roc_auc": {
+        "mean_across_subsets": 0.917538644470868,
+        "sd_across_subsets": 0.026266522244828002,
+        "percentile95_across_subset_means": [
+          0.8687611474435197,
+          0.9683353151010703
+        ]
+      }
+    },
+    "n42_balanced": {
+      "accuracy": {
+        "mean_across_subsets": 0.8743571428571429,
+        "sd_across_subsets": 0.04591409025179883,
+        "percentile95_across_subset_means": [
+          0.7732142857142856,
+          0.9550892857142854
+        ]
+      },
+      "balanced_accuracy": {
+        "mean_across_subsets": 0.8743571428571429,
+        "sd_across_subsets": 0.04591409025179881,
+        "percentile95_across_subset_means": [
+          0.7732142857142856,
+          0.9550892857142854
+        ]
+      },
+      "sensitivity": {
+        "mean_across_subsets": 0.8444285714285713,
+        "sd_across_subsets": 0.04885095068143018,
+        "percentile95_across_subset_means": [
+          0.740238095238095,
+          0.9298214285714286
+        ]
+      },
+      "specificity": {
+        "mean_across_subsets": 0.9042857142857145,
+        "sd_across_subsets": 0.0472776880378069,
+        "percentile95_across_subset_means": [
+          0.8039880952380953,
+          0.9843452380952381
+        ]
+      },
+      "macro_f1": {
+        "mean_across_subsets": 0.8740890668341555,
+        "sd_across_subsets": 0.04607339894971166,
+        "percentile95_across_subset_means": [
+          0.7724523943963237,
+          0.9550527145677633
+        ]
+      },
+      "roc_auc": {
+        "mean_across_subsets": 0.9166791383219954,
+        "sd_across_subsets": 0.04110993185032941,
+        "percentile95_across_subset_means": [
+          0.8361252834467121,
+          0.9879166666666667
+        ]
+      }
+    }
+  }
+}

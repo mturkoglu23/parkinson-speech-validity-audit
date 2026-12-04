@@ -1,0 +1,141 @@
+{
+  "seed": 20261202,
+  "replicates": 10000,
+  "unit": "participant cluster; all 20 repeated OOF predictions retained together",
+  "variants": {
+    "egemaps_only": {
+      "pooled_balanced_accuracy": 0.8637001811594203,
+      "balanced_accuracy_95ci": [
+        0.8015041000808357,
+        0.9199328231292517
+      ],
+      "pooled_roc_auc": 0.9123646965579708,
+      "roc_auc_95ci": [
+        0.8440987078049321,
+        0.9682129329298419
+      ]
+    },
+    "fusion": {
+      "pooled_balanced_accuracy": 0.9018795289855073,
+      "balanced_accuracy_95ci": [
+        0.8460519283667322,
+        0.9505333897485494
+      ],
+      "pooled_roc_auc": 0.9277264492753623,
+      "roc_auc_95ci": [
+        0.862464181163638,
+        0.9799814842511633
+      ]
+    },
+    "fusion_age_sex_residualized": {
+      "pooled_balanced_accuracy": 0.7946557971014493,
+      "balanced_accuracy_95ci": [
+        0.7244050178210818,
+        0.8611190693715642
+      ],
+      "pooled_roc_auc": 0.8878260869565218,
+      "roc_auc_95ci": [
+        0.8203538260060744,
+        0.9433625230493011
+      ]
+    },
+    "metadata_only": {
+      "pooled_balanced_accuracy": 0.6454030797101449,
+      "balanced_accuracy_95ci": [
+        0.5615325963718821,
+        0.7269163832199547
+      ],
+      "pooled_roc_auc": 0.7088354846014493,
+      "roc_auc_95ci": [
+        0.6034764775815218,
+        0.8062540976426926
+      ]
+    },
+    "ssl_only": {
+      "pooled_balanced_accuracy": 0.8971920289855073,
+      "balanced_accuracy_95ci": [
+        0.8397644524822062,
+        0.9471673655656464
+      ],
+      "pooled_roc_auc": 0.9158163496376812,
+      "roc_auc_95ci": [
+        0.8440540435409427,
+        0.9735671590909091
+      ]
+    },
+    "technical_only": {
+      "pooled_balanced_accuracy": 0.7242074275362319,
+      "balanced_accuracy_95ci": [
+        0.6503274181765729,
+        0.7948940317406032
+      ],
+      "pooled_roc_auc": 0.795595561594203,
+      "roc_auc_95ci": [
+        0.7047848396369646,
+        0.8762051387928051
+      ]
+    }
+  },
+  "paired_differences_vs_fusion": {
+    "egemaps_only": {
+      "balanced_accuracy_delta": 0.03817934782608701,
+      "balanced_accuracy_delta_95ci": [
+        -0.013383363981622294,
+        0.09175992063492061
+      ],
+      "roc_auc_delta": 0.015361752717391486,
+      "roc_auc_delta_95ci": [
+        -0.037595917443064154,
+        0.0659336231203008
+      ]
+    },
+    "fusion_age_sex_residualized": {
+      "balanced_accuracy_delta": 0.10722373188405798,
+      "balanced_accuracy_delta_95ci": [
+        0.059198967020320965,
+        0.16047070637695635
+      ],
+      "roc_auc_delta": 0.03990036231884053,
+      "roc_auc_delta_95ci": [
+        -0.005045482161404627,
+        0.08656941262145926
+      ]
+    },
+    "metadata_only": {
+      "balanced_accuracy_delta": 0.2564764492753624,
+      "balanced_accuracy_delta_95ci": [
+        0.16673460144927543,
+        0.3497537364130434
+      ],
+      "roc_auc_delta": 0.218890964673913,
+      "roc_auc_delta_95ci": [
+        0.109792824074074,
+        0.3348858664772728
+      ]
+    },
+    "ssl_only": {
+      "balanced_accuracy_delta": 0.004687499999999956,
+      "balanced_accuracy_delta_95ci": [
+        -0.016529876373626528,
+        0.026438515039953217
+      ],
+      "roc_auc_delta": 0.011910099637681082,
+      "roc_auc_delta_95ci": [
+        -0.007368995854962542,
+        0.03673149229242973
+      ]
+    },
+    "technical_only": {
+      "balanced_accuracy_delta": 0.17767210144927537,
+      "balanced_accuracy_delta_95ci": [
+        0.11379031002964435,
+        0.24457603458049876
+      ],
+      "roc_auc_delta": 0.13213088768115933,
+      "roc_auc_delta_95ci": [
+        0.053756275677214,
+        0.216138730415212
+      ]
+    }
+  }
+}

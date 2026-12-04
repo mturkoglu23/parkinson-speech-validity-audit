@@ -1,0 +1,108 @@
+{
+  "method": "complement of label-independent energy-VAD active intervals",
+  "top_db": 35,
+  "frame_seconds": 0.025,
+  "hop_seconds": 0.01,
+  "active_interval_padding_seconds_each_side": 0.1,
+  "minimum_total_complementary_audio_seconds": 0.5,
+  "encoder_revision": "0b5b8e868dd84f03fd87d01f9c4ff0f080fecfe8",
+  "encoder_weight_sha256": "3249fe98bfc62fcbc26067f724716a6ec49d12c4728a2af1df659013905dff21",
+  "labels_used_for_extraction": false,
+  "test_used_for_selection": false,
+  "cohorts": {
+    "mdvr": {
+      "input": 37,
+      "eligible": 37,
+      "hc": 21,
+      "pd": 16
+    },
+    "neurovoz": {
+      "input": 94,
+      "eligible": 51,
+      "hc": 28,
+      "pd": 23
+    }
+  },
+  "silence_fraction": {
+    "mdvr_mean": 0.19615280430535698,
+    "neurovoz_mean": 0.029921507003961897
+  },
+  "summary": {
+    "mdvr": {
+      "accuracy": {
+        "mean": 0.42972972972972984,
+        "sd": 0.06068819628330685,
+        "min": 0.24324324324324326,
+        "max": 0.5135135135135135
+      },
+      "balanced_accuracy": {
+        "mean": 0.4291666666666668,
+        "sd": 0.060649598199702975,
+        "min": 0.24404761904761904,
+        "max": 0.5119047619047619
+      },
+      "sensitivity": {
+        "mean": 0.425,
+        "sd": 0.09850861570655153,
+        "min": 0.25,
+        "max": 0.5625
+      },
+      "specificity": {
+        "mean": 0.4333333333333333,
+        "sd": 0.09127074933259365,
+        "min": 0.23809523809523808,
+        "max": 0.5714285714285714
+      },
+      "macro_f1": {
+        "mean": 0.4245861974153458,
+        "sd": 0.060610165711945815,
+        "min": 0.24269005847953215,
+        "max": 0.5102941176470588
+      },
+      "roc_auc": {
+        "mean": 0.3912946428571429,
+        "sd": 0.07683298819436016,
+        "min": 0.27380952380952384,
+        "max": 0.5476190476190477
+      }
+    },
+    "neurovoz": {
+      "accuracy": {
+        "mean": 0.5352941176470589,
+        "sd": 0.06396517598067193,
+        "min": 0.4117647058823529,
+        "max": 0.6274509803921569
+      },
+      "balanced_accuracy": {
+        "mean": 0.5278726708074534,
+        "sd": 0.0644067188099882,
+        "min": 0.40993788819875776,
+        "max": 0.6296583850931676
+      },
+      "sensitivity": {
+        "mean": 0.4521739130434783,
+        "sd": 0.10404226810715109,
+        "min": 0.30434782608695654,
+        "max": 0.6521739130434783
+      },
+      "specificity": {
+        "mean": 0.6035714285714286,
+        "sd": 0.09262550634328047,
+        "min": 0.42857142857142855,
+        "max": 0.7857142857142857
+      },
+      "macro_f1": {
+        "mean": 0.5250098350398669,
+        "sd": 0.06485353210454835,
+        "min": 0.4097222222222222,
+        "max": 0.626877165960724
+      },
+      "roc_auc": {
+        "mean": 0.5116847826086957,
+        "sd": 0.05077668180643463,
+        "min": 0.42546583850931674,
+        "max": 0.5885093167701864
+      }
+    }
+  }
+}

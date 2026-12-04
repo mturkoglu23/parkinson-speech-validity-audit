@@ -1,0 +1,289 @@
+{
+  "dataset": "NeuroVoz v1.0.0",
+  "participants": 94,
+  "tasks": [
+    "ABLANDADA",
+    "ACAMPADA",
+    "BARBAS",
+    "BURRO",
+    "CALLE",
+    "CARMEN",
+    "DIABLO",
+    "GANGA",
+    "MANGA",
+    "PAN_VINO",
+    "PATATA_BLANDA",
+    "PERRO",
+    "PETACA_BLANCA",
+    "PIDIO",
+    "SOMBRA",
+    "TOMAS"
+  ],
+  "evaluation": "20x repeated 5-fold outer / 4-fold inner speaker-level nested CV",
+  "base_model": "three wav2vec2 layer means + eGeMAPSv02 + fold-local ANOVA + RBF-SVM",
+  "stacker": "fixed L2 logistic regression, C=0.1",
+  "reliability": "normalized squared positive inner-OOF task AUC above 0.5",
+  "test_used_for_selection": false,
+  "summary": {
+    "participant_mean_baseline": {
+      "accuracy": {
+        "mean": 0.8968085106382981,
+        "sd": 0.015084364819082943,
+        "min": 0.8617021276595744,
+        "max": 0.925531914893617
+      },
+      "balanced_accuracy": {
+        "mean": 0.8976222826086957,
+        "sd": 0.01492033124809724,
+        "min": 0.8627717391304348,
+        "max": 0.9257246376811594
+      },
+      "sensitivity": {
+        "mean": 0.859375,
+        "sd": 0.02776635364495745,
+        "min": 0.8125,
+        "max": 0.9166666666666666
+      },
+      "specificity": {
+        "mean": 0.9358695652173911,
+        "sd": 0.017947346684389087,
+        "min": 0.9130434782608695,
+        "max": 0.9565217391304348
+      },
+      "macro_f1": {
+        "mean": 0.8967353318300972,
+        "sd": 0.015113879930635687,
+        "min": 0.8615611192930781,
+        "max": 0.9255234861346915
+      },
+      "roc_auc": {
+        "mean": 0.9273437500000001,
+        "sd": 0.00880513198888134,
+        "min": 0.9085144927536232,
+        "max": 0.947463768115942
+      }
+    },
+    "task_uniform": {
+      "accuracy": {
+        "mean": 0.8813829787234042,
+        "sd": 0.01554142279051468,
+        "min": 0.8404255319148937,
+        "max": 0.9148936170212766
+      },
+      "balanced_accuracy": {
+        "mean": 0.882110507246377,
+        "sd": 0.015622737070681073,
+        "min": 0.8401268115942029,
+        "max": 0.9148550724637681
+      },
+      "sensitivity": {
+        "mean": 0.8479166666666667,
+        "sd": 0.023512003901951427,
+        "min": 0.8125,
+        "max": 0.9166666666666666
+      },
+      "specificity": {
+        "mean": 0.9163043478260869,
+        "sd": 0.028453838638055052,
+        "min": 0.8260869565217391,
+        "max": 0.9565217391304348
+      },
+      "macro_f1": {
+        "mean": 0.8813051590186289,
+        "sd": 0.015557106733764337,
+        "min": 0.8402628299535516,
+        "max": 0.9148550724637681
+      },
+      "roc_auc": {
+        "mean": 0.9372509057971014,
+        "sd": 0.005212684316668301,
+        "min": 0.9284420289855073,
+        "max": 0.9465579710144928
+      }
+    },
+    "task_reliability": {
+      "accuracy": {
+        "mean": 0.8835106382978726,
+        "sd": 0.013577683240017697,
+        "min": 0.851063829787234,
+        "max": 0.9148936170212766
+      },
+      "balanced_accuracy": {
+        "mean": 0.8841938405797102,
+        "sd": 0.013730883380496028,
+        "min": 0.8505434782608696,
+        "max": 0.9153079710144928
+      },
+      "sensitivity": {
+        "mean": 0.8520833333333334,
+        "sd": 0.0242768209427783,
+        "min": 0.8125,
+        "max": 0.8958333333333334
+      },
+      "specificity": {
+        "mean": 0.916304347826087,
+        "sd": 0.03175855961539963,
+        "min": 0.8260869565217391,
+        "max": 0.9565217391304348
+      },
+      "macro_f1": {
+        "mean": 0.8834205071650979,
+        "sd": 0.013611121001923394,
+        "min": 0.8507936507936508,
+        "max": 0.9148936170212766
+      },
+      "roc_auc": {
+        "mean": 0.9386548913043479,
+        "sd": 0.00562507523308952,
+        "min": 0.9279891304347826,
+        "max": 0.9483695652173912
+      }
+    },
+    "task_ridge_stacking": {
+      "accuracy": {
+        "mean": 0.8882978723404257,
+        "sd": 0.012681692780409991,
+        "min": 0.8723404255319149,
+        "max": 0.9042553191489362
+      },
+      "balanced_accuracy": {
+        "mean": 0.8890851449275363,
+        "sd": 0.01260507920575472,
+        "min": 0.8727355072463767,
+        "max": 0.9053442028985508
+      },
+      "sensitivity": {
+        "mean": 0.8520833333333332,
+        "sd": 0.026090962115138016,
+        "min": 0.7916666666666666,
+        "max": 0.8958333333333334
+      },
+      "specificity": {
+        "mean": 0.9260869565217391,
+        "sd": 0.02274558103393903,
+        "min": 0.8913043478260869,
+        "max": 0.9565217391304348
+      },
+      "macro_f1": {
+        "mean": 0.8882100227861848,
+        "sd": 0.012731596513033539,
+        "min": 0.8718181818181818,
+        "max": 0.9042444821731749
+      },
+      "roc_auc": {
+        "mean": 0.9430027173913043,
+        "sd": 0.008205335340159641,
+        "min": 0.9261775362318841,
+        "max": 0.9578804347826086
+      }
+    }
+  },
+  "mean_paired_delta_vs_participant_mean": {
+    "task_uniform": {
+      "accuracy": -0.015425531914893603,
+      "balanced_accuracy": -0.015511775362318857,
+      "sensitivity": -0.011458333333333343,
+      "specificity": -0.019565217391304367,
+      "macro_f1": -0.015430172811468352,
+      "roc_auc": 0.009907155797101408
+    },
+    "task_reliability": {
+      "accuracy": -0.01329787234042552,
+      "balanced_accuracy": -0.013428442028985516,
+      "sensitivity": -0.0072916666666666685,
+      "specificity": -0.019565217391304363,
+      "macro_f1": -0.01331482466499942,
+      "roc_auc": 0.011311141304347766
+    },
+    "task_ridge_stacking": {
+      "accuracy": -0.008510638297872315,
+      "balanced_accuracy": -0.008537137681159417,
+      "sensitivity": -0.00729166666666668,
+      "specificity": -0.009782608695652178,
+      "macro_f1": -0.008525309043912521,
+      "roc_auc": 0.015658967391304318
+    }
+  },
+  "task_summary": {
+    "GANGA": {
+      "mean_inner_auc": 0.92732806693333,
+      "sd_inner_auc": 0.020804910747227328,
+      "mean_reliability_weight": 0.08517270501956464
+    },
+    "ACAMPADA": {
+      "mean_inner_auc": 0.8929594371699635,
+      "sd_inner_auc": 0.02798458095268552,
+      "mean_reliability_weight": 0.07220301683289934
+    },
+    "BARBAS": {
+      "mean_inner_auc": 0.8882952841505473,
+      "sd_inner_auc": 0.03306510486401712,
+      "mean_reliability_weight": 0.07036368933596215
+    },
+    "PATATA_BLANDA": {
+      "mean_inner_auc": 0.8837655823840035,
+      "sd_inner_auc": 0.02906738628296175,
+      "mean_reliability_weight": 0.06853658466742711
+    },
+    "PIDIO": {
+      "mean_inner_auc": 0.8826563202878992,
+      "sd_inner_auc": 0.029334000565855927,
+      "mean_reliability_weight": 0.0682040761368382
+    },
+    "PERRO": {
+      "mean_inner_auc": 0.8757753603806235,
+      "sd_inner_auc": 0.025536243956207003,
+      "mean_reliability_weight": 0.06585167067837122
+    },
+    "PETACA_BLANCA": {
+      "mean_inner_auc": 0.8756200127252758,
+      "sd_inner_auc": 0.03412662005720277,
+      "mean_reliability_weight": 0.06586210779111336
+    },
+    "ABLANDADA": {
+      "mean_inner_auc": 0.8720294180820496,
+      "sd_inner_auc": 0.030062875359930918,
+      "mean_reliability_weight": 0.0644613625066759
+    },
+    "TOMAS": {
+      "mean_inner_auc": 0.8633180295680296,
+      "sd_inner_auc": 0.031986758253882745,
+      "mean_reliability_weight": 0.06170134750094154
+    },
+    "SOMBRA": {
+      "mean_inner_auc": 0.8583864684522579,
+      "sd_inner_auc": 0.035846355873362656,
+      "mean_reliability_weight": 0.059959648530057266
+    },
+    "MANGA": {
+      "mean_inner_auc": 0.857260165023323,
+      "sd_inner_auc": 0.02988153642187866,
+      "mean_reliability_weight": 0.05949682829564061
+    },
+    "BURRO": {
+      "mean_inner_auc": 0.8544131125052179,
+      "sd_inner_auc": 0.030889318657374105,
+      "mean_reliability_weight": 0.05860966931384569
+    },
+    "DIABLO": {
+      "mean_inner_auc": 0.8528728728728728,
+      "sd_inner_auc": 0.03413625497704057,
+      "mean_reliability_weight": 0.05803823059140581
+    },
+    "CALLE": {
+      "mean_inner_auc": 0.8238397861424177,
+      "sd_inner_auc": 0.03819251174600851,
+      "mean_reliability_weight": 0.049066867966927656
+    },
+    "CARMEN": {
+      "mean_inner_auc": 0.8178099607704872,
+      "sd_inner_auc": 0.0383084615280588,
+      "mean_reliability_weight": 0.047219926082486784
+    },
+    "PAN_VINO": {
+      "mean_inner_auc": 0.8111352597536807,
+      "sd_inner_auc": 0.031554472563697644,
+      "mean_reliability_weight": 0.04525226874984269
+    }
+  }
+}

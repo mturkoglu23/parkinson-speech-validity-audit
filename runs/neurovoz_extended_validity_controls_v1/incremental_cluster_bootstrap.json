@@ -1,0 +1,19 @@
+{
+  "contrast": "combined_nuisance_plus_speech minus combined_nuisance_only",
+  "replicates": 10000,
+  "seed": 20261204,
+  "balanced_accuracy": {
+    "mean_difference": 0.1744839391952702,
+    "ci95": [
+      0.10784742937506812,
+      0.2455013888888888
+    ]
+  },
+  "roc_auc": {
+    "mean_difference": 0.13154152264564145,
+    "ci95": [
+      0.058340501945970735,
+      0.2096121185257928
+    ]
+  }
+}

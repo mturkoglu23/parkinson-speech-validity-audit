@@ -16,6 +16,15 @@ model_cache/
 **/oof_predictions.csv
 **/pooled_oof_predictions.csv
 **/predictions_*.csv
+**/protocol.json
+**/*manifest*.csv
+**/fold_selections.csv
+**/random_size_control_seed_results.csv
+**/participant_*.csv
+**/*speaker_ids*.csv
+reports/neurovoz*
+runs/neurovoz_lr_selected_model_v1/
+data/features/
 .pytest_cache/
 .idea/
 .vscode/

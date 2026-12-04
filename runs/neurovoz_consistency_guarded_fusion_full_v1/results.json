@@ -1,0 +1,109 @@
+{
+  "dataset": "NeuroVoz v1.0.0",
+  "participants": 94,
+  "classes": {
+    "HC": 46,
+    "PD": 48
+  },
+  "evaluation": "20x repeated 5-fold outer / 4-fold inner speaker-level nested CV",
+  "model": "fixed task-consistency guarded robust logit fusion",
+  "fixed_parameters": {
+    "alpha": 0.25,
+    "beta": 1.0,
+    "task_center": "median logit",
+    "task_disagreement": "median absolute logit deviation"
+  },
+  "threshold_grid": [
+    0.35,
+    0.65,
+    0.025
+  ],
+  "test_used_for_selection": false,
+  "posthoc_parameter_tuning": false,
+  "summary": {
+    "participant_mean_baseline": {
+      "accuracy": {
+        "mean": 0.9010638297872342,
+        "sd": 0.01468417769084031,
+        "min": 0.8617021276595744,
+        "max": 0.925531914893617
+      },
+      "balanced_accuracy": {
+        "mean": 0.9018795289855073,
+        "sd": 0.014545749399520087,
+        "min": 0.8627717391304348,
+        "max": 0.926177536231884
+      },
+      "sensitivity": {
+        "mean": 0.8635416666666667,
+        "sd": 0.025716167520255132,
+        "min": 0.8125,
+        "max": 0.8958333333333334
+      },
+      "specificity": {
+        "mean": 0.9402173913043477,
+        "sd": 0.01709559816645762,
+        "min": 0.9130434782608695,
+        "max": 0.9565217391304348
+      },
+      "macro_f1": {
+        "mean": 0.9009982594780563,
+        "sd": 0.014722305438977597,
+        "min": 0.8615611192930781,
+        "max": 0.9255234861346915
+      },
+      "roc_auc": {
+        "mean": 0.9273437500000001,
+        "sd": 0.00880513198888134,
+        "min": 0.9085144927536232,
+        "max": 0.947463768115942
+      }
+    },
+    "fixed_consistency_guarded_fusion": {
+      "accuracy": {
+        "mean": 0.8952127659574469,
+        "sd": 0.017692194538485605,
+        "min": 0.8617021276595744,
+        "max": 0.925531914893617
+      },
+      "balanced_accuracy": {
+        "mean": 0.8959918478260869,
+        "sd": 0.01753223618496441,
+        "min": 0.8627717391304348,
+        "max": 0.9257246376811594
+      },
+      "sensitivity": {
+        "mean": 0.8593749999999998,
+        "sd": 0.03013356597294144,
+        "min": 0.8125,
+        "max": 0.9166666666666666
+      },
+      "specificity": {
+        "mean": 0.9326086956521739,
+        "sd": 0.019824119698456367,
+        "min": 0.8913043478260869,
+        "max": 0.9565217391304348
+      },
+      "macro_f1": {
+        "mean": 0.8951409782652456,
+        "sd": 0.017734202865351555,
+        "min": 0.8615611192930781,
+        "max": 0.9255234861346915
+      },
+      "roc_auc": {
+        "mean": 0.9277626811594205,
+        "sd": 0.008490139352672232,
+        "min": 0.9103260869565217,
+        "max": 0.9456521739130435
+      }
+    }
+  },
+  "mean_paired_delta_guarded_minus_baseline": {
+    "accuracy": -0.005851063829787217,
+    "balanced_accuracy": -0.005887681159420288,
+    "sensitivity": -0.004166666666666674,
+    "specificity": -0.007608695652173925,
+    "macro_f1": -0.005857281212810655,
+    "roc_auc": 0.0004189311594202494
+  }
+}
